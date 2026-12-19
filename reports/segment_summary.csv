@@ -1,0 +1,6 @@
+segment,customers,mrr,avg_sessions,avg_churn_risk
+Core,2536,64483.0000,13.5871,0.0305
+New,1168,31355.0000,12.5340,0.0615
+Champion,763,26724.0000,32.1719,0.0059
+High value at risk,615,22432.0000,3.0675,0.0572
+Low engagement,383,5649.0000,2.9891,0.0751

@@ -1,0 +1,27 @@
+{
+  "closing_mrr": 150643.0,
+  "active_customers": 5465,
+  "avg_monthly_net_revenue_retention_last_12m": 0.9603362117344646,
+  "ab_test": {
+    "control_n": 6091.0,
+    "treatment_n": 5909.0,
+    "control_rate": 0.12099819405680512,
+    "treatment_rate": 0.14266373328820445,
+    "lift": 0.021665539231399328,
+    "ci_low": 0.009558020084864284,
+    "ci_high": 0.03377305837793437,
+    "p_value": 0.0004495811128413483,
+    "srm_p_value": 0.09662810199007091,
+    "minimum_detectable_effect": 0.016683128443012764,
+    "ticket_diff_p_value": 0.7282118573468811,
+    "decision": "Ship: conversion rose and support tickets did not change significantly"
+  },
+  "churn_model": {
+    "train_rows": 34303.0,
+    "test_rows": 28130.0,
+    "test_auc": 0.7480152228013841,
+    "base_churn_rate": 0.041912548880199074,
+    "top_decile_churn_rate": 0.13295414148595805,
+    "top_decile_share_of_churn": 0.31721798134011875
+  }
+}
